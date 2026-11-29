@@ -1,12 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="banners/steampunk/02-pressure-valve.still.webp">
-<img src="banners/steampunk/02-pressure-valve.webp" alt="Steampunk riveted copper boiler venting steam from a brass safety valve, its gauge needle in the red, a red wheel valve on the inlet pipe, a city of bridges through the windows." width="100%">
-</picture>
+<img src="banners/night/03-library.webp" alt="Painted night scene of a home library with shelves of technical books and manga, a leather armchair, a cat asleep on a cushion, and a desk lamp by a window over a city." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Those things that you are expecting are the evals."
+> "Intent debt is real debt, and right now it compounds faster than the technical kind." - [Intent debt is real debt](https://maraschio.com/writing/intent-debt-is-real-debt/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
