@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/night/03-library.webp" alt="Painted night scene of a home library with shelves of technical books and manga, a leather armchair, a cat asleep on a cushion, and a desk lamp by a window over a city." width="100%">
+<img src="banners/woodblock/03-scarecrow.webp" alt="Woodblock print of a straw scarecrow in a wide hat standing upright in a rice field while rain and wind bend the stalks." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Intent debt is real debt, and right now it compounds faster than the technical kind." - [Intent debt is real debt](https://maraschio.com/writing/intent-debt-is-real-debt/)
+> "When AI can write the code, judgment is the only moat left." - [When craft commoditizes, judgment is the moat](https://maraschio.com/writing/judgment-is-the-moat/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
