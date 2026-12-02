@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/dark-psychology/02-sunk-cost.webp" alt="Near-black night scene: a rowing boat half sunk in still water with coins spilling out, its rope still tied to a pier post where a lantern burns." width="100%">
+<img src="banners/plate/01-dissected-bell.webp" alt="Engraved encyclopedia plate of a brass hand bell with its parts, crown, handle, yoke and clapper, laid out around it on callout lines; an incident taken apart piece by piece." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "The world isn't perfect. But it's there for us, doing the best it can... that's what makes it so damn beautiful." - attributed to Roy Mustang, Fullmetal Alchemist
+> "A distributed system is one in which the failure of a computer you didn't even know existed can render your own computer unusable." - Leslie Lamport, [an email of 1987](https://lamport.azurewebsites.net/pubs/distributed-system.txt)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
