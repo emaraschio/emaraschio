@@ -22,7 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v7
+      # Pinned by commit: the only action in Ezequiel's repos that really runs,
+      # with contents: write. Dependabot proposes the bumps; Bulma reads each
+      # release before merging one (dotfiles agents/plans/dependabot-mesh.md).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set the current banner
         run: python3 scripts/rotate_banner.py
       - name: Set the current quote

@@ -1,0 +1,17 @@
+# Dependabot for the one workflow here (rotate-banner.yml), whose action runs
+# on GitHub with contents: write. Its pull requests are never merged by a
+# job: Bulma reads the release behind each bump (dotfiles
+# agents/plans/dependabot-mesh.md, 2026-12-02). The workflow runs only on a
+# schedule, so a Dependabot pull request runs nothing.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "saturday"
+      time: "03:00"
+      timezone: "America/Argentina/Buenos_Aires"
+    open-pull-requests-limit: 1
+    commit-message:
+      prefix: "ci(deps)"
