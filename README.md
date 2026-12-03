@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/plate/01-dissected-bell.webp" alt="Engraved encyclopedia plate of a brass hand bell with its parts, crown, handle, yoke and clapper, laid out around it on callout lines; an incident taken apart piece by piece." width="100%">
+<img src="banners/pixel/01-agent-org.webp" alt="Isometric pixel-art office of five desks, each with its own lamp and screen, and a small wheeled cart carrying one envelope down the aisle; an org of agents, each at its own desk, with one messenger between them." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "A distributed system is one in which the failure of a computer you didn't even know existed can render your own computer unusable." - Leslie Lamport, [an email of 1987](https://lamport.azurewebsites.net/pubs/distributed-system.txt)
+> "You don't want an agent programmatically poking around, grabbing some data and then massaging campaigns."
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
