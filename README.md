@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/pixel/01-agent-org.webp" alt="Isometric pixel-art office of five desks, each with its own lamp and screen, and a small wheeled cart carrying one envelope down the aisle; an org of agents, each at its own desk, with one messenger between them." width="100%">
+<img src="banners/watercolor/03-oak.webp" alt="Watercolor of an oak sapling growing from cracked stone steps, the hills behind passing from spring to winter." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "You don't want an agent programmatically poking around, grabbing some data and then massaging campaigns."
+> "Lead time is a system property, not a stopwatch on your engineers." - [Lead time is a system property](https://maraschio.com/writing/lead-time-is-a-system-property/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
