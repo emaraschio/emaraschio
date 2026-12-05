@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/watercolor/03-oak.webp" alt="Watercolor of an oak sapling growing from cracked stone steps, the hills behind passing from spring to winter." width="100%">
+<img src="banners/manuscript/01-charter.webp" alt="Illuminated initial on vellum framing a sealed parchment charter with five gold roundels around it, each bearing one plain shape, joined to it by gold lines; a charter is what holds the pods to one page." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Lead time is a system property, not a stopwatch on your engineers." - [Lead time is a system property](https://maraschio.com/writing/lead-time-is-a-system-property/)
+> "A rule does not go away with its reason, because the reason was never written down." - [My capacity limit became everyone's second approval](https://maraschio.com/writing/my-limit-became-a-control/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
