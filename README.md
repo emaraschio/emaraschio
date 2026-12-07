@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/mosaic/02-clinic-door.webp" alt="Mosaic of a small stone clinic on a quiet street at night, its arched door open and lit from inside, warm windows and a lantern, a small red cross above the door, cypresses and dark houses around it." width="100%">
+<img src="banners/cutaway/01-five-workshops.webp" alt="Cutaway of a long stone house: five different workshops side by side on the ground floor, a forge, a loom, a press, a lens bench, a carpentry shop, and one long shared table under skylights above them all; five pods, one direction." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "If the trigger is this and the outcome is this, I don't need people in between."
+> "People become stronger because they have memories they can't forget." - Tsunade, Naruto
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
