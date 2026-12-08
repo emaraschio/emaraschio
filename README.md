@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/cutaway/01-five-workshops.webp" alt="Cutaway of a long stone house: five different workshops side by side on the ground floor, a forge, a loom, a press, a lens bench, a carpentry shop, and one long shared table under skylights above them all; five pods, one direction." width="100%">
+<img src="banners/alien/02-translator.webp" alt="Retro pulp sci-fi: a glowing crystal on a stone plinth between two very different alien monoliths, their violet and green beams meeting inside it and rising as one." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "People become stronger because they have memories they can't forget." - Tsunade, Naruto
+> "If a KR doesn't change what you ship, skip, or escalate, it isn't a goal." - [OKRs your engineers can feel](https://maraschio.com/writing/okrs-your-engineers-can-feel/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
