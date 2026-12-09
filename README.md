@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/alien/02-translator.webp" alt="Retro pulp sci-fi: a glowing crystal on a stone plinth between two very different alien monoliths, their violet and green beams meeting inside it and rising as one." width="100%">
+<img src="banners/poster/03-lever.webp" alt="Screenprint poster of a long lever on a small fulcrum lifting a huge boulder on a hilltop." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "If a KR doesn't change what you ship, skip, or escalate, it isn't a goal." - [OKRs your engineers can feel](https://maraschio.com/writing/okrs-your-engineers-can-feel/)
+> "The workers are handicapped by the system, and the system belongs to the management." - W. Edwards Deming, Out of the Crisis (1982)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
