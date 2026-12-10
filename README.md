@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/poster/03-lever.webp" alt="Screenprint poster of a long lever on a small fulcrum lifting a huge boulder on a hilltop." width="100%">
+<img src="banners/blueprint/03-hive.webp" alt="Blueprint cutaway of a beehive, bees streaming in and out past thousands of orderly hexagonal cells." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "The workers are handicapped by the system, and the system belongs to the management." - W. Edwards Deming, Out of the Crisis (1982)
+> "One corrosive person sets your team's ceiling, not your best engineer." - [One bad apple and team trust](https://maraschio.com/writing/one-bad-apple-and-team-trust/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
