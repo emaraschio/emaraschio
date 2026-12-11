@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/blueprint/03-hive.webp" alt="Blueprint cutaway of a beehive, bees streaming in and out past thousands of orderly hexagonal cells." width="100%">
+<img src="banners/dark-psychology/12-foot-in-door.webp" alt="Near-black interior: a heavy door held open a crack by a small wedge, cold light spilling through the gap, a row of larger and larger wedges lined up behind it." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "One corrosive person sets your team's ceiling, not your best engineer." - [One bad apple and team trust](https://maraschio.com/writing/one-bad-apple-and-team-trust/)
+> "I do think engineers need to grasp more of this knowledge in order to fully close the loop."
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
