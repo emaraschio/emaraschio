@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/dark-psychology/12-foot-in-door.webp" alt="Near-black interior: a heavy door held open a crack by a small wedge, cold light spilling through the gap, a row of larger and larger wedges lined up behind it." width="100%">
+<img src="banners/matrix/03-read-it.webp" alt="Green code rain on black: a curved bank of old CRT monitors scrolling glyphs, the centre screen paused under a magnifying glass." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "I do think engineers need to grasp more of this knowledge in order to fully close the loop."
+> "Spiral out, keep going." - Tool, Lateralus
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
