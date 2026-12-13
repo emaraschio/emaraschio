@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/matrix/03-read-it.webp" alt="Green code rain on black: a curved bank of old CRT monitors scrolling glyphs, the centre screen paused under a magnifying glass." width="100%">
+<img src="banners/hermetic/12-philosophers-stone.webp" alt="Gold engraving on deep green: a glowing red stone on a cushion at the centre, grey rocks on the left turning step by step into gold ingots on the right as they pass it." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Spiral out, keep going." - Tool, Lateralus
+> "A prompt that worked once in your session is not a workflow." - [Package the workflow, not the prompt paste](https://maraschio.com/writing/package-the-workflow-not-the-prompt/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
