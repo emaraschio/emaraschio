@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/hermetic/12-philosophers-stone.webp" alt="Gold engraving on deep green: a glowing red stone on a cushion at the centre, grey rocks on the left turning step by step into gold ingots on the right as they pass it." width="100%">
+<img src="banners/cyberpunk/02-clinic-tower.webp" alt="Cyberpunk hospital tower crowned by a glowing cyan cross over a rain-soaked neon city, small drones at its landing pads and every window lit." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "A prompt that worked once in your session is not a workflow." - [Package the workflow, not the prompt paste](https://maraschio.com/writing/package-the-workflow-not-the-prompt/)
+> "Quality showed up because arguments surface bad ideas." - [Peer review was never a quality gate](https://maraschio.com/writing/peer-review-was-never-a-quality-gate/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
