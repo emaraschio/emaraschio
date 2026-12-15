@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/cyberpunk/02-clinic-tower.webp" alt="Cyberpunk hospital tower crowned by a glowing cyan cross over a rain-soaked neon city, small drones at its landing pads and every window lit." width="100%">
+<img src="banners/papercut/03-mosaic.webp" alt="Papercut diorama of a mosaic of a sunrise over hills taking shape on a wall, a tray of new tiles waiting." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Quality showed up because arguments surface bad ideas." - [Peer review was never a quality gate](https://maraschio.com/writing/peer-review-was-never-a-quality-gate/)
+> "In my opinion, architecture is still relevant: being able to do system design and database design."
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
