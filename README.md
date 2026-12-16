@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/papercut/03-mosaic.webp" alt="Papercut diorama of a mosaic of a sunrise over hills taking shape on a wall, a tray of new tiles waiting." width="100%">
+<img src="banners/stained-glass/03-empty-frame.webp" alt="An empty leaded frame laid out on a glazier&#x27;s bench, with stacks of cobalt, ruby, amber and green glass waiting beside it." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "In my opinion, architecture is still relevant: being able to do system design and database design."
+> "Drive out fear, so that everyone may work effectively for the company." - W. Edwards Deming, the 14 points (1982)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
