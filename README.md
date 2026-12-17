@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/stained-glass/03-empty-frame.webp" alt="An empty leaded frame laid out on a glazier&#x27;s bench, with stacks of cobalt, ruby, amber and green glass waiting beside it." width="100%">
+<img src="banners/hermetic/03-vibration.webp" alt="Gold engraving on deep green: a struck tuning fork at the centre sends concentric rings across the frame, setting small planets and gears in motion on either side." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Drive out fear, so that everyone may work effectively for the company." - W. Edwards Deming, the 14 points (1982)
+> "I learned the hard way that boxes without charters are just furniture." - [Pod charters before org charts](https://maraschio.com/writing/pod-charters-before-org-charts/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
