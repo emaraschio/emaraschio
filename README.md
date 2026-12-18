@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/hermetic/03-vibration.webp" alt="Gold engraving on deep green: a struck tuning fork at the centre sends concentric rings across the frame, setting small planets and gears in motion on either side." width="100%">
+<img src="banners/cutaway/04-station-platform.webp" alt="Cutaway of one long underground station hall with a waiting train, and from it separate stairways and escalators rising to a bakery, a library, a glasshouse florist, a clockmaker and a tailor on the street above; a platform is one product that many teams build on." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "I learned the hard way that boxes without charters are just furniture." - [Pod charters before org charts](https://maraschio.com/writing/pod-charters-before-org-charts/)
+> "Try not to become a man of success, but rather try to become a man of value." - Albert Einstein, LIFE (1955)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
