@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/cutaway/04-station-platform.webp" alt="Cutaway of one long underground station hall with a waiting train, and from it separate stairways and escalators rising to a bakery, a library, a glasshouse florist, a clockmaker and a tailor on the street above; a platform is one product that many teams build on." width="100%">
+<img src="banners/risograph/03-scale-model.webp" alt="Risograph print of a small cardboard model house on a drafting table, lit by an adjustable lamp, with a pencil, a folding ruler and rolled plans around it." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Try not to become a man of success, but rather try to become a man of value." - Albert Einstein, LIFE (1955)
+> "A team that ships fast for a quarter and burns out the next one did not win." - [Protecting engineers from AI burnout](https://maraschio.com/writing/protecting-engineers-from-ai-burnout/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
