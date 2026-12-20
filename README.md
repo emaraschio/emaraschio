@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/risograph/03-scale-model.webp" alt="Risograph print of a small cardboard model house on a drafting table, lit by an adjustable lamp, with a pencil, a folding ruler and rolled plans around it." width="100%">
+<img src="banners/diorama/03-mailboxes.webp" alt="Miniature country lane lined with little mailboxes on posts, cottages and felt trees behind, nobody waiting." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "A team that ships fast for a quarter and burns out the next one did not win." - [Protecting engineers from AI burnout](https://maraschio.com/writing/protecting-engineers-from-ai-burnout/)
+> "If we identify a topic that doesn't have any documentation, we need to start with that."
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
