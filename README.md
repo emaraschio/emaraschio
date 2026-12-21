@@ -1,9 +1,12 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/diorama/03-mailboxes.webp" alt="Miniature country lane lined with little mailboxes on posts, cottages and felt trees behind, nobody waiting." width="100%">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="banners/steampunk/03-governor.still.webp">
+<img src="banners/steampunk/03-governor.webp" alt="Steampunk flyball governor spinning on a steam engine, its two brass balls lifted outward, the throttle linkage running off to a valve, a flywheel at the left." width="100%">
+</picture>
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "If we identify a topic that doesn't have any documentation, we need to start with that."
+> "People optimize for what they see rewarded, not for what you say you value." - [Recognition is a system, not a mood](https://maraschio.com/writing/recognition-is-a-system/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
