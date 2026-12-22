@@ -1,12 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="banners/steampunk/03-governor.still.webp">
-<img src="banners/steampunk/03-governor.webp" alt="Steampunk flyball governor spinning on a steam engine, its two brass balls lifted outward, the throttle linkage running off to a valve, a flywheel at the left." width="100%">
-</picture>
+<img src="banners/embroidery/03-unpicked-seam.webp" alt="A line of stitches on linen ending where it was unpicked, loose rust thread curling beside a seam ripper and a spool." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "People optimize for what they see rewarded, not for what you say you value." - [Recognition is a system, not a mood](https://maraschio.com/writing/recognition-is-a-system/)
+> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." - Martin Fowler, Refactoring (1999)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
