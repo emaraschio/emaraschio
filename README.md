@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/embroidery/03-unpicked-seam.webp" alt="A line of stitches on linen ending where it was unpicked, loose rust thread curling beside a seam ripper and a spool." width="100%">
+<img src="banners/charcoal/03-blocked-city.webp" alt="Charcoal skyline blocked in as plain boxes and cylinders, with only one tower in the middle drawn out with windows." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." - Martin Fowler, Refactoring (1999)
+> "Push through the pain. Giving up hurts more." - attributed to Vegeta, Dragon Ball Z
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
