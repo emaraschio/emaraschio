@@ -1,9 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/charcoal/03-blocked-city.webp" alt="Charcoal skyline blocked in as plain boxes and cylinders, with only one tower in the middle drawn out with windows." width="100%">
+<img src="banners/plate/02-nautilus.webp" alt="Engraved encyclopedia plate of a nautilus shell in section, each chamber larger than the last; debt grows the same way, every turn wider than the one before." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Push through the pain. Giving up hurts more." - attributed to Vegeta, Dragon Ball Z
+> "Add a rule and you have not added a behavior." - [Seventeen rules was too many](https://maraschio.com/writing/seventeen-rules-was-too-many/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
