@@ -1,9 +1,12 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<img src="banners/plate/02-nautilus.webp" alt="Engraved encyclopedia plate of a nautilus shell in section, each chamber larger than the last; debt grows the same way, every turn wider than the one before." width="100%">
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="banners/pixel/02-local-ci.still.webp">
+<img src="banners/pixel/02-local-ci.webp" alt="Isometric pixel-art office where a laptop feeds parcels onto a conveyor through a scanner arch with a green lamp, passed parcels stacked beyond it and one set aside under a red lamp; continuous integration running on one laptop." width="100%">
+</picture>
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "Add a rule and you have not added a behavior." - [Seventeen rules was too many](https://maraschio.com/writing/seventeen-rules-was-too-many/)
+> "To do the compounding thing, we need to be able to connect the primitives."
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
