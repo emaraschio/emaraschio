@@ -1,12 +1,9 @@
 <!-- banner:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="banners/pixel/02-local-ci.still.webp">
-<img src="banners/pixel/02-local-ci.webp" alt="Isometric pixel-art office where a laptop feeds parcels onto a conveyor through a scanner arch with a green lamp, passed parcels stacked beyond it and one set aside under a red lamp; continuous integration running on one laptop." width="100%">
-</picture>
+<img src="banners/dark-psychology/03-anchor.webp" alt="Near-black still life: a heavy iron anchor on a table, its chain dragging one pan of a brass balance scale down while a few small weights sit on the other." width="100%">
 <!-- banner:end -->
 
 <!-- quote:start (rotated daily by .github/workflows/rotate-banner.yml) -->
-> "To do the compounding thing, we need to be able to connect the primitives."
+> "A specialist who knows one system is one reorg away from irrelevant." - [Sideways is not backwards](https://maraschio.com/writing/sideways-is-not-backwards/)
 <!-- quote:end -->
 
 I'm **Ezequiel Maraschio**, Director of Engineering at [Circle Medical](https://www.circlemedical.com/). I build teams that ship healthcare products patients and providers depend on.
